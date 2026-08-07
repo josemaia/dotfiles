@@ -24,6 +24,13 @@ test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell
 builtin source /Users/ctw00143/.4wm/functions.sh
 builtin source /Users/ctw00143/.4wm/alias.sh
 
-# DAYTONA PATH
-DAYTONA_INIT=/Users/ctw00143/daytona/dev-tools/etc/shell-init.sh
-[ -f $DAYTONA_INIT ] && . $DAYTONA_INIT
+# bun completions
+[ -s "/Users/ctw00143/.bun/_bun" ] && source "/Users/ctw00143/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+# peon-ping quick controls
+alias peon="bash /Users/ctw00143/.claude/hooks/peon-ping/peon.sh"
+[ -f /Users/ctw00143/.claude/hooks/peon-ping/completions.bash ] && source /Users/ctw00143/.claude/hooks/peon-ping/completions.bash
