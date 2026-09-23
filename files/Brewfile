@@ -12,7 +12,7 @@ tap "int128/kubelogin", trusted: true
 tap "isen-ng/dotnet-sdk-versions", trusted: true
 tap "jakehilborn/jakehilborn", trusted: true
 tap "kreuzwerker/taps", trusted: true
-tap "peonping/tap", "https://github.com/PeonPing/homebrew-tap"
+tap "peonping/tap", "https://github.com/PeonPing/homebrew-tap", trusted: true
 tap "utkuozdemir/pv-migrate", trusted: true
 # Cryptographic recipes and primitives for Python
 brew "cryptography"
@@ -48,8 +48,8 @@ brew "glib"
 brew "harfbuzz"
 # C/C++ and Java libraries for Unicode and globalization
 brew "icu4c@76"
-# Image format providing lossless and lossy compression for web images
-brew "webp"
+# TIFF library and utilities
+brew "libtiff"
 # Development kit for the Java programming language
 brew "openjdk"
 # Remove large files or passwords from Git history like git-filter-branch
@@ -70,6 +70,8 @@ brew "cmake"
 brew "cmctl"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
+# Tool for interacting with remote images and registries
+brew "crane"
 # Little utility for managing credentials in the cloud
 brew "credstash"
 # Get a file from an HTTP, HTTPS or FTP server
@@ -176,6 +178,10 @@ brew "mgba"
 brew "mkdocs"
 # HTTP/2 C Library
 brew "nghttp2"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# AI coding agent, built for the terminal
+brew "opencode"
 # Command-line client for OpenStack
 brew "openstackclient"
 # SSL/TLS VPN implementing OSI layer 2 or 3 secure network extension
@@ -214,8 +220,6 @@ brew "python@3.9"
 brew "qemu"
 # Persistent key-value database, with built-in net interface
 brew "redis"
-# Search tool like grep and The Silver Searcher
-brew "ripgrep"
 # Database of common MIME types
 brew "shared-mime-info"
 # Static analysis and lint tool, for (ba)sh scripts
