@@ -6,3 +6,4 @@ source /opt/homebrew/etc/bash_completion.d/az
 source /opt/homebrew/etc/bash_completion.d/aws_bash_completer
 [[ $commands[kubectl] ]] && source <(kubectl completion zsh)
 eval "$(register-python-argcomplete pipx)"
+source <(4wm completion zsh)
